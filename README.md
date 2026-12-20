@@ -1,16 +1,13 @@
 <div align="center">
 
 ```text
-       ██████╗   ██████╗  ███████╗ ███████╗
-      ██╔════╝  ██╔═══██╗ ╚══███╔╝ ╚══███╔╝
-      ██║  ███╗ ██║   ██║   ███╔╝    ███╔╝
-      ██║   ██║ ██║   ██║  ███╔╝    ███╔╝
-      ╚██████╔╝ ╚██████╔╝ ███████╗ ███████╗
-       ╚═════╝   ╚═════╝  ╚══════╝ ╚══════╝
+  __        __   _   _   __   __
+  \ \      / /  | | | |  \ \ / /
+   \ \ /\ / /   | |_| |   \ V /
+    \ V  V /    |  _  |    | |
+     \_/\_/     |_| |_|    |_|
 
-   ─── E L E V E N   Y E A R S   T E A C H I N G ───
-   ───  I N F R A S T R U C T U R E   T O   ─────────
-   ───      E X P L A I N   I T S E L F     ─────────
+  the question every broken pipeline refuses to answer
 ```
 
 **Jorge González** · Platform & DevOps Engineer · Guadalajara, MX `UTC−6`
@@ -29,17 +26,22 @@
 ---
 
 ```text
-┌─ whoami ──────────────────────────────────────────────────────────────┐
-│                                                                       │
-│   11 years   infrastructure · security · networks                     │
-│    3 years   platform — applications, environments, migrations        │
-│                                                                       │
-│   I spent a decade learning how infrastructure fails quietly.         │
-│   Now I build the things that make it say so out loud.                │
-│                                                                       │
-│   verdict   ALLOW                                                     │
-│                                                                       │
-└───────────────────────────────────────────────────────────────────────┘
+$ whoami --explain
+
+  [ ok  ]  network      1 -> 10 Gbps          datacenter, migrated
+  [ ok  ]  firewalls    20 interconnected     on-premise + cloud
+  [ ok  ]  controls     ~90 automated         AWS . Azure . GCP
+  [ ok  ]  signing      ~46 repositories      manual -> Cloud KMS
+  [ ok  ]  devsecops    every build           built it from zero
+  [ run ]  migration    ~50 .NET apps         Azure -> AWS
+
+  11 years   infrastructure . security . networks
+   3 years   platform - applications, environments, migrations
+
+  I spent a decade learning how infrastructure fails quietly.
+  Now I build the things that make it say so out loud.
+
+  verdict    ALLOW
 ```
 
 ### Track record
