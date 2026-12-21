@@ -82,7 +82,14 @@ Both diagnostic tools follow one rule: **anything the documentation does not bac
 
 ### Certifications
 
-Microsoft Certified: DevOps Engineer Expert · Azure Solutions Architect Expert · Azure Security Engineer Associate · HashiCorp Certified: Terraform Associate (003). AWS in progress.
+**Active**
+Microsoft Certified: DevOps Engineer Expert `2027` · Azure Solutions Architect Expert `2027` · Azure Security Engineer Associate `2027` · HashiCorp Certified: Terraform Associate 003 `2027` · MCSE: Core Infrastructure · MCSA: Windows Server 2016
+
+**Earned, now expired**
+Microsoft Certified: Azure Administrator Associate · Microsoft 365 Certified: Security Administrator Associate · Microsoft 365 Identity and Services
+
+**In progress**
+AWS
 
 ---
 
