@@ -54,7 +54,7 @@ I spent a decade learning how infrastructure fails quietly — a route nobody as
 
 ### Projects
 
-**oidcwhy** · Go · *v0.1.0, releasing shortly*
+**[oidcwhy](https://github.com/p3rformative/oidcwhy)** · Go · *v0.1.1*
 Why a GitHub Actions job cannot assume an AWS IAM role over OIDC. Predicts the claims each job will present, evaluates them against the trust policy, and names the condition that rejected them. Text, JSON and SARIF.
 
 **[reachwhy](https://github.com/p3rformative/reachwhy)** · Python
