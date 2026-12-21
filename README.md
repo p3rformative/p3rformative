@@ -1,6 +1,6 @@
-## Jorge González
+## Platform and DevOps engineer
 
-Platform and DevOps engineer. Guadalajara, Mexico · `UTC−6`
+Guadalajara, Mexico · `UTC−6`
 
 Eleven years in infrastructure, security and networks. The last three building platform: applications, environments, and the migrations that move them.
 
