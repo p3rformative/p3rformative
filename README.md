@@ -1,122 +1,91 @@
-<div align="center">
+## Jorge González
 
-```text
-  __          __   _    _   __     __
-  \ \        / /  | |  | |  \ \   / /
-   \ \  /\  / /   | |__| |   \ \_/ /
-    \ \/  \/ /    |  __  |    \   /
-     \  /\  /     | |  | |     | |
-      \/  \/      |_|  |_|     |_|
+Platform and DevOps engineer. Guadalajara, Mexico · `UTC−6`
 
-  the question every broken pipeline refuses to answer
-```
+Eleven years in infrastructure, security and networks. The last three building platform: applications, environments, and the migrations that move them.
 
-**Jorge González** · Platform & DevOps Engineer · Guadalajara, MX `UTC−6`
-
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white)
-![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-
-</div>
+I spent a decade learning how infrastructure fails quietly — a route nobody associated, a claim that doesn't match, a policy that works in one job and silently denies the next. Now I build the things that make it say so out loud.
 
 ---
 
-```text
-$ whoami --explain
-
-  [ ok  ]  network      1 -> 10 Gbps          datacenter, migrated
-  [ ok  ]  firewalls    20 interconnected     on-premise + cloud
-  [ ok  ]  controls     ~90 automated         AWS . Azure . GCP
-  [ ok  ]  signing      ~46 repositories      manual -> Cloud KMS
-  [ ok  ]  devsecops    every build           built it from zero
-  [ run ]  migration    ~50 .NET apps         Azure -> AWS
-
-  11 years   infrastructure . security . networks
-   3 years   platform - applications, environments, migrations
-
-  I spent a decade learning how infrastructure fails quietly.
-  Now I build the things that make it say so out loud.
-
-  verdict    ALLOW
-```
-
 ### Track record
 
-|  |  |
-|---:|:---|
-| **~90** | security controls automated across AWS and Azure — identity, cryptography, data, compute, network |
-| **~46** | repositories migrated from manual code signing to Cloud KMS |
-| **~50** | .NET applications in flight to a new platform and delivery pipeline |
-| **20** | interconnected firewalls operated across on-premise and cloud |
-| **1 → 10 Gbps** | datacenter network migration |
-| **0** | DevSecOps practice before I built one. It runs on every build now. |
+**Security**
 
-### Problems I get called for
+- **~90 automated controls** across AWS and Azure — identity and access, cryptography, data, compute, network. They run on a schedule, not on a vibe.
+- **Security in CI/CD.** Dependency, secret and static analysis gates assembled from open-source parts and shipped as pipeline templates, so they run on every build without anyone remembering to add them.
+- **Centralized logging and SIEM.** Perimeter, platform and application telemetry in one place, with the alerting to match.
+- **DRP and BCP.** Backup, replication and documented recovery paths for the platform — exercised, not filed.
+- **Code signing** moved off a manual legacy process onto Cloud KMS, across **~46 repositories**.
+- **Vaultwarden** deployed and operated as the organization's credential store.
+
+**Platform and delivery**
+
+- **Built the DevSecOps practice from nothing.** There was no such practice before; it now runs on every build in the organization.
+- **Infrastructure as code** consolidated into a monorepo with enforced standards and real module boundaries.
+- **Templated CI/CD** across GitHub Actions and Azure DevOps.
+- **~50 .NET applications** in flight to a new platform and delivery pipeline, database moves included. Next phase: Azure to AWS.
+- **ChatOps in Microsoft Teams.** An internal assistant built on OpenAI and Azure AI Foundry, so the team queries environments and runs routine operations from the channel it already lives in.
+
+**Infrastructure and networks**
+
+- A datacenter network migrated from **1 to 10 Gbps**.
+- **20 interconnected firewalls** operated across on-premise and cloud.
+- VPN access backed by RADIUS and NPS.
+
+**In progress**
+
+- A **multi-cloud telemetry path from AWS, Azure and GCP into the corporate SIEM** — one normalized stream across three providers instead of three consoles.
+
+---
+
+### What people call me for
 
 > **"The pipeline says access denied and the error tells us nothing."**
-> OIDC federation between GitHub and AWS. IAM trust policies. Conditions that match in one job and fail silently in the next.
+> OIDC federation between GitHub and AWS. Trust policies, and conditions that match in one job and fail silently in the next.
 
 > **"It works from my laptop but not from the app."**
 > Private endpoints, DNS zones, routing, security groups, data-plane RBAC — hop by hop, until something actually explains itself.
 
-> **"We don't know whether this cloud account is secure."**
-> Security auditing that runs on a schedule instead of on a vibe. Across two clouds, in one report.
-
-> **"Every build is a snowflake."**
-> Templated CI/CD, DevSecOps gates assembled from open-source parts, signing keys that live in a KMS instead of on someone's laptop.
-
-> **"This Terraform is unmaintainable."**
-> IaC monorepos with real module boundaries, enforced standards, and the discipline to keep them boring.
-
-> **"These 50 apps need to be somewhere else by next quarter."**
-> Datacenter, cloud-to-cloud and legacy-to-managed migrations — including the unglamorous half, where you rewire delivery so the team keeps shipping mid-move.
-
-### Building
-
-```text
-oidcwhy      Which OIDC claim your AWS trust policy rejected, and why.        Go
-             Predicts each Actions job's claims, evaluates them against
-             the policy, explains the mismatch. Text · JSON · SARIF.
-
-reachwhy     Which hop breaks between an Azure app and its private            Python
-             endpoint. DNS, network, RBAC. Read-only, evidence first.
-
-openfamiliar Pixel-art desktop companion for the Codex CLI.                   Rust
-             No account, no telemetry, no saved history.                      Tauri
-```
-
-Both diagnostic tools follow one rule: **anything the documentation does not back is reported as `UNKNOWN`, never as a pass.** A tool that guesses is worse than no tool.
-
-### Stack
-
-```text
-clouds       Azure · AWS · GCP
-iac          Terraform · Terragrunt · monorepo at scale
-delivery     GitHub Actions · Azure DevOps · templated pipelines · DevSecOps gates
-security     IAM & RBAC · Cloud KMS · code signing · SIEM · firewalls · RADIUS/NPS
-runtime      Docker · containers · Kubernetes (growing) · Linux · Windows Server
-code         Go · Rust · Python · PowerShell · Bash · .NET
-```
-
-### Certifications
-
-![Microsoft](https://img.shields.io/badge/DevOps_Engineer_Expert-0078D4?style=flat-square&logo=microsoft&logoColor=white)
-![Microsoft](https://img.shields.io/badge/Azure_Solutions_Architect_Expert-0078D4?style=flat-square&logo=microsoft&logoColor=white)
-![Microsoft](https://img.shields.io/badge/Azure_Security_Engineer-0078D4?style=flat-square&logo=microsoft&logoColor=white)
-![HashiCorp](https://img.shields.io/badge/Terraform_Associate-7B42BC?style=flat-square&logo=terraform&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-in_progress-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white)
+> **"These fifty apps need to be somewhere else by next quarter."**
+> Datacenter, cloud-to-cloud and legacy-to-managed migrations, including the unglamorous half: rewiring delivery so the team keeps shipping mid-move.
 
 ---
 
-<div align="center">
+### Projects
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jorgegozz/)
+**oidcwhy** · Go · *v0.1.0, releasing shortly*
+Why a GitHub Actions job cannot assume an AWS IAM role over OIDC. Predicts the claims each job will present, evaluates them against the trust policy, and names the condition that rejected them. Text, JSON and SARIF.
+
+**[reachwhy](https://github.com/p3rformative/reachwhy)** · Python
+Why an Azure app cannot reach its PaaS dependency. DNS, private endpoint, network and data-plane RBAC — hop by hop, read-only.
+
+**[openfamiliar](https://github.com/p3rformative/openfamiliar)** · Rust · Tauri
+A pixel-art desktop companion for the Codex CLI. No account, no telemetry, no saved history.
+
+Both diagnostic tools follow one rule: **anything the documentation does not back is reported as `UNKNOWN`, never as a pass.** A tool that guesses is worse than no tool.
+
+---
+
+### Stack
+
+| | |
+|---|---|
+| **Clouds** | Azure · AWS · GCP |
+| **IaC** | Terraform · Terragrunt · monorepo at scale |
+| **Delivery** | GitHub Actions · Azure DevOps · templated pipelines · DevSecOps gates |
+| **Security** | IAM & RBAC · Cloud KMS · code signing · SIEM · firewalls · RADIUS/NPS · DRP/BCP |
+| **Runtime** | Docker · containers · Kubernetes · Linux · Windows Server |
+| **Code** | Go · Rust · Python · PowerShell · Bash · .NET |
+
+---
+
+### Certifications
+
+Microsoft Certified: DevOps Engineer Expert · Azure Solutions Architect Expert · Azure Security Engineer Associate · HashiCorp Certified: Terraform Associate (003). AWS in progress.
+
+---
+
+[LinkedIn](https://www.linkedin.com/in/jorgegozz/)
 
 <sub>常に簡素で、動じることなく。</sub>
-
-</div>
